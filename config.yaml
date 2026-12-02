@@ -2,5 +2,5 @@ options:
   metacontroller-image:
     type: string
     # changing the image might require to update runAsUser and runAsGroup in metacontroller.yaml
-    default: docker.io/misohu/metacontroller:4.17.6-ubuntu-26-04
+    default: docker.io/charmedkubeflow/metacontroller:4.17.6-852d097-20261201213057
     description: Metacontroller image
